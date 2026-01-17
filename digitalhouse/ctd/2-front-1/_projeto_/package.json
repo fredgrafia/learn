@@ -11,6 +11,6 @@
   "author": "Willian Sant Anna",
   "license": "ISC",
   "dependencies": {
-    "bootstrap": "^4.1.3"
+    "bootstrap": "^5.0.0"
   }
 }
